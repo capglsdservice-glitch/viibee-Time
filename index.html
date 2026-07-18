@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Viibee Time — Sidhapudur, Coimbatore</title>
+<meta name="description" content="Viibee Time — Chaat, Rolls, Butter Chicken, Kebabs, Chole Bhature, Biryani and more in Sidhapudur, Coimbatore. Open till late.">
+<link rel="icon" id="favicon" type="image/png" href="">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Work+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="siteNav">
+  <div class="wrap navbar">
+    <a href="#top" class="brand">
+      <span class="brand-mark"><img class="brand-mark-img" alt="Viibee Time logo"></span>
+      <span class="brand-text">
+        <strong>Viibee Time</strong>
+        <span>Sidhapudur · Coimbatore</span>
+      </span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#menu">Menu</a>
+      <a href="#amenities">Services</a>
+      <a href="#why">Why Us</a>
+      <a href="#faq">FAQ</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#visit" class="btn btn-outline">Order Now</a>
+      <button class="burger" id="burgerBtn" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero-grain"></div>
+  <div class="string-lights" id="stringLights"></div>
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <span class="eyebrow">Sidhapudur, Coimbatore · North Indian &amp; fast food</span>
+      <h1 class="hero-title">Flavor that keeps<br><em>the vibe going.</em></h1>
+      <p class="hero-sub">Viibee Time is Sidhapudur's go-to spot for chaat, rolls, kebabs and biryani — fresh ingredients, authentic recipes, and a welcoming atmosphere, open late into the night.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-solid">See the menu</a>
+        <a href="#visit" class="btn btn-outline">Get directions</a>
+      </div>
+      <div class="hero-chips">
+        <span class="chip"><span class="dot" id="statusDot"></span><span id="statusText">Checking hours…</span></span>
+        <span class="chip">Dine-in · Takeaway · Delivery</span>
+        <span class="chip">Veg options available</span>
+      </div>
+    </div>
+
+    <div class="ticket-stack">
+      <div class="ticket-shadow-card"></div>
+      <div class="hero-ticket">
+        <span class="stamp">Customer favourite</span>
+        <div class="ticket-top">
+          <strong>Order&nbsp;No. 12</strong>
+          <span>11:24&nbsp;PM</span>
+        </div>
+        <div class="ticket-row"><span>Butter Chicken</span><b>Bestseller</b></div>
+        <div class="ticket-row"><span>Chole Bhature</span><b>Popular</b></div>
+        <div class="ticket-row"><span>Kebab Platter</span><b>Chef's pick</b></div>
+        <div class="ticket-row"><span>Gol Gappe</span><b>Street style</b></div>
+        <div class="ticket-total">
+          <span>Ready&nbsp;for pickup</span>
+          <strong>Fresh &amp; hot</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="strip">
+  <div class="strip-track" id="marqueeTrack">
+    <span>Chaat</span>
+    <span>Rolls</span>
+    <span>Butter Chicken</span>
+    <span>Kebabs</span>
+    <span>Chole Bhature</span>
+    <span>Biryani</span>
+    <span>Samosa</span>
+    <span>Gol Gappe</span>
+  </div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-visual reveal">
+      <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="100" cy="150" rx="62" ry="10" fill="rgba(28,23,18,0.15)"/>
+        <path d="M55 70h90l-8 70a20 20 0 0 1-20 18H83a20 20 0 0 1-20-18l-8-70z" fill="#fbf1de" stroke="#1c1712" stroke-width="4"/>
+        <path d="M145 78c18-2 30 10 28 26-2 14-16 22-30 20" stroke="#1c1712" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <path d="M75 40c-6 8-6 14 0 20M100 34c-6 8-6 14 0 20M125 40c-6 8-6 14 0 20" stroke="#1c1712" stroke-width="4" fill="none" stroke-linecap="round"/>
+      </svg>
+      <div class="about-badge">
+        <span>VIIBEE TIME</span>
+        <span>SIDHAPUDUR</span>
+      </div>
+    </div>
+    <div class="about-text reveal">
+      <span class="eyebrow">The story so far</span>
+      <h2 style="margin-top:14px;font-size:clamp(2rem,3.4vw,2.7rem);color:var(--charcoal);">A neighbourhood favourite in Sidhapudur.</h2>
+      <p style="margin-top:20px;">Located in the lively neighbourhood of Sidhapudur, Coimbatore, Viibee Time is a popular destination for food lovers seeking delicious flavours, quality ingredients, and a welcoming atmosphere.</p>
+      <p>Whether you're planning a quick snack, a family meal, or a late-night food outing, we offer a comfortable setting with friendly service and a menu that caters to a variety of tastes — from North Indian favourites to fast food classics.</p>
+      <div class="about-stats">
+        <div class="stat"><strong>8+</strong><span>Signature Dishes</span></div>
+        <div class="stat"><strong>Late</strong><span>Night Hours</span></div>
+        <div class="stat"><strong>Veg</strong><span>Options Available</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENU / BESTSELLERS ============ -->
+<section class="menu" id="menu">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">On the menu</span>
+      <h2>Popular dishes &amp; regular favourites</h2>
+      <p>Flavourful dishes prepared with fresh ingredients and authentic recipes. Filter by section to find what you're craving.</p>
+    </div>
+    <div class="tabs">
+      <button class="tab-btn active" data-cat="all">All</button>
+      <button class="tab-btn" data-cat="street">Street Food &amp; Chaat</button>
+      <button class="tab-btn" data-cat="rollskebab">Rolls &amp; Kebabs</button>
+      <button class="tab-btn" data-cat="mains">Mains</button>
+    </div>
+    <div class="menu-grid" id="menuGrid">
+
+      <div class="menu-card show" data-cat="street">
+        <span class="tag">Bestseller</span>
+        <h4>Chaat</h4>
+        <p class="desc">Tangy, spiced street-style chaat loaded with fresh toppings.</p>
+        <div class="foot"><span class="price">Ask price</span><span class="rating">Customer favourite</span></div>
+      </div>
+
+      <div class="menu-card show" data-cat="street">
+        <span class="tag">Popular</span>
+        <h4>Gol Gappe</h4>
+        <p class="desc">Crisp puris, spiced water and tangy filling — classic street-side gol gappe.</p>
+        <div class="foot"><span class="price">Ask price</span><span class="rating">Veg</span></div>
+      </div>
+
+      <div class="menu-card show" data-cat="street">
+        <h4>Samosa</h4>
+        <p class="desc">Golden, crisp-fried pastry with a spiced potato filling, served hot.</p>
+        <div class="foot"><span class="price">Ask price</span><span class="rating">Veg</span></div>
+      </div>
+
+      <div class="menu-card show" data-cat="rollskebab">
+        <span class="tag">Popular</span>
+        <h4>Rolls</h4>
+        <p class="desc">Soft, generously stuffed rolls — a quick and satisfying favourite.</p>
+        <div class="foot"><span class="price">Ask price</span><span class="rating">Popular pick</span></div>
+      </div>
+
+      <div class="menu-card show" data-cat="rollskebab">
+        <span class="tag">Bestseller</span>
+        <h4>Kebabs</h4>
+        <p class="desc">Smoky, well-spiced kebabs grilled to order.</p>
+        <div class="foot"><span class="price">Ask price</span><span class="rating">Customer favourite</span></div>
+      </div>
+
+      <div class="menu-card show" data-cat="mains">
+        <span class="tag">Bestseller</span>
+        <h4>Butter Chicken</h4>
+        <p class="desc">Rich, creamy tomato gravy with tender chicken — a North Indian classic.</p>
+        <div class="foot"><span class="price">Ask price</span><span class="rating">Customer favourite</span></div>
+      </div>
+
+      <div class="menu-card show" data-cat="mains">
+        <span class="tag">Popular</span>
+        <h4>Chole Bhature</h4>
+        <p class="desc">Fluffy fried bhature paired with spiced chickpea curry.</p>
+        <div class="foot"><span class="price">Ask price</span><span class="rating">Veg</span></div>
+      </div>
+
+      <div class="menu-card show" data-cat="mains">
+        <span class="tag">Popular</span>
+        <h4>Biryani</h4>
+        <p class="desc">Fragrant, layered biryani cooked with authentic spices.</p>
+        <div class="foot"><span class="price">Ask price</span><span class="rating">Popular pick</span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES & AMENITIES ============ -->
+<section class="combos" id="amenities">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">How you can order</span>
+      <h2>Services &amp; amenities.</h2>
+      <p>However you'd like to enjoy your meal, Viibee Time makes it easy.</p>
+    </div>
+
+    <div class="combo-cat reveal">
+      <div class="combo-cat-head"><h3>Dining Options</h3><div class="line"></div></div>
+      <div class="combo-row">
+        <div class="combo-ticket">
+          <div class="combo-num"><span>Dine-in</span><span>★</span></div>
+          <div class="combo-price">On-site</div>
+          <ul class="combo-items"><li>Warm, inviting ambiance</li><li>Comfortable seating</li><li>Attentive, friendly service</li></ul>
+        </div>
+        <div class="combo-ticket">
+          <div class="combo-num"><span>Takeaway</span><span>★</span></div>
+          <div class="combo-price">Quick pickup</div>
+          <ul class="combo-items"><li>Freshly prepared to go</li><li>Great for a quick meal</li></ul>
+        </div>
+        <div class="combo-ticket">
+          <div class="combo-num"><span>Home Delivery</span><span>★</span></div>
+          <div class="combo-price">To your door</div>
+          <ul class="combo-items"><li>Available in the area</li><li>Additional delivery charges may apply</li></ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="combo-cat reveal">
+      <div class="combo-cat-head"><h3>Food Preferences</h3><div class="line"></div></div>
+      <div class="combo-row">
+        <div class="combo-ticket">
+          <div class="combo-num"><span>Vegetarian</span><span>★</span></div>
+          <div class="combo-price">Veg options</div>
+          <ul class="combo-items"><li>A variety of vegetarian dishes</li><li>Suitable for different dietary preferences</li></ul>
+        </div>
+        <div class="combo-ticket">
+          <div class="combo-num"><span>Customization</span><span>★</span></div>
+          <div class="combo-price">On request</div>
+          <ul class="combo-items"><li>Order customization for specific requirements</li><li>Subject to restaurant approval</li></ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="combo-cat reveal">
+      <div class="combo-cat-head"><h3>Group &amp; Party Orders</h3><div class="line"></div></div>
+      <div class="combo-row">
+        <div class="combo-ticket">
+          <div class="combo-num"><span>Party Orders</span><span>★</span></div>
+          <div class="combo-price">Available</div>
+          <ul class="combo-items"><li>Availability confirmed with the restaurant</li><li>Ideal for gatherings &amp; celebrations</li></ul>
+        </div>
+      </div>
+    </div>
+
+    <p style="margin-top:36px;font-family:var(--mono);font-size:.75rem;color:var(--ink-soft);">Please confirm availability and specific requirements directly with the restaurant.</p>
+  </div>
+</section>
+
+<!-- ============ VIBE ============ -->
+<section class="vibe" id="vibe">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">The vibe</span>
+      <h2>Comfortable seating, quality food, late-night energy.</h2>
+      <p>A relaxed atmosphere perfect for casual visits, family meals, or late-night cravings.</p>
+    </div>
+    <div class="vibe-grid reveal">
+      <div class="vibe-tile v1 big"><span>Butter Chicken</span></div>
+      <div class="vibe-tile v2"><span>Biryani</span></div>
+      <div class="vibe-tile v3"><span>Chaat</span></div>
+      <div class="vibe-tile v4"><span>Kebabs</span></div>
+      <div class="vibe-tile v5"><span>Late Night</span></div>
+      <div class="vibe-tile v6"><span>Comfortable Seating</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY VISIT ============ -->
+<section class="reviews" id="why">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow" style="color:var(--chili);">Why visit</span>
+      <h2>Why Visit Viibee Time?</h2>
+      <p>Viibee Time has become a favourite among locals for its tasty food, convenient location, and reliable service.</p>
+    </div>
+    <div class="review-grid">
+      <div class="review-card reveal">
+        <div class="review-stars">✦✦✦</div>
+        <p class="review-quote">Delicious flavours, quality ingredients, and authentic recipes across chaat, rolls, kebabs, biryani and more.</p>
+        <div class="review-person">
+          <div class="review-avatar">T</div>
+          <div><strong>Tasty Food</strong><span>Fresh, made-to-order</span></div>
+        </div>
+      </div>
+      <div class="review-card reveal">
+        <div class="review-stars">✦✦✦</div>
+        <p class="review-quote">An extensive menu and flexible operating hours make it easy to drop by for lunch, dinner, or a late-night craving.</p>
+        <div class="review-person">
+          <div class="review-avatar">L</div>
+          <div><strong>Convenient Location</strong><span>Sidhapudur, Coimbatore</span></div>
+        </div>
+      </div>
+      <div class="review-card reveal">
+        <div class="review-stars">✦✦✦</div>
+        <p class="review-quote">A comfortable dining atmosphere with friendly service — reliable whether you're dining alone, with friends, or with family.</p>
+        <div class="review-person">
+          <div class="review-avatar">S</div>
+          <div><strong>Reliable Service</strong><span>Dine-in, takeaway &amp; delivery</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="reviews" id="faq" style="background:var(--cream);">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow" style="color:var(--chili);">Good to know</span>
+      <h2>Frequently asked questions</h2>
+      <p>Answers to the questions we hear most often.</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item reveal">
+        <h4>What are the popular food items at Viibee Time?</h4>
+        <p>Popular dishes include Chaat, Rolls, Butter Chicken, Kebabs, Chole Bhature, Biryani, Samosa, and Gol Gappe.</p>
+      </div>
+      <div class="faq-item reveal">
+        <h4>Are vegetarian options available?</h4>
+        <p>Yes, Viibee Time offers a variety of vegetarian dishes. Customers with specific dietary requirements can contact the restaurant for more information.</p>
+      </div>
+      <div class="faq-item reveal">
+        <h4>Does Viibee Time accept party orders?</h4>
+        <p>Party orders may be available. It's recommended to contact the restaurant directly to confirm availability and discuss your requirements.</p>
+      </div>
+      <div class="faq-item reveal">
+        <h4>Does Viibee Time provide home delivery?</h4>
+        <p>Yes, home delivery is available. Delivery charges may apply depending on the order and delivery location.</p>
+      </div>
+      <div class="faq-item reveal">
+        <h4>Can I customize my order?</h4>
+        <p>Yes, order customization may be possible based on your preferences. Contact the restaurant before placing your order to discuss any special requests.</p>
+      </div>
+      <div class="faq-item reveal">
+        <h4>How can I contact Viibee Time in Sidhapudur, Coimbatore?</h4>
+        <p>You can reach Viibee Time using the contact information provided on their official listing for reservations, enquiries, or order-related assistance.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISIT ============ -->
+<section class="visit" id="visit">
+  <div class="wrap visit-grid">
+    <div class="reveal">
+      <span class="eyebrow">Find us</span>
+      <h2>Sidhapudur, Coimbatore.</h2>
+      <p class="visit-lead">A lively neighbourhood spot for chaat, rolls, kebabs, biryani and more — reach out via our official listing for reservations or order-related assistance.</p>
+
+      <div class="info-row">
+        <div class="info-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div>
+          <h4>Address</h4>
+          <p>Sidhapudur, Coimbatore, Tamil Nadu</p>
+        </div>
+      </div>
+      <div class="info-row">
+        <div class="info-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+        </div>
+        <div>
+          <h4>Hours</h4>
+          <p>Monday – Sunday · 12:00 AM – 3:00 AM &amp; 12:00 PM – 11:00 PM</p>
+        </div>
+      </div>
+      <div class="info-row">
+        <div class="info-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92z"/></svg>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p>See our official listing for phone, reservations &amp; order enquiries</p>
+        </div>
+      </div>
+
+      <div class="visit-actions">
+        <a class="btn btn-solid" href="https://www.google.com/maps/search/?api=1&query=Viibee+Time+Sidhapudur+Coimbatore" target="_blank" rel="noopener">Get directions</a>
+        <a class="btn btn-outline" href="#faq">Contact info</a>
+      </div>
+    </div>
+
+    <div class="map-card reveal">
+      <div class="map-visual">
+        <svg class="pin" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C7.6 2 4 5.6 4 10c0 6 8 12 8 12s8-6 8-12c0-4.4-3.6-8-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>
+      </div>
+      <div class="hours-table">
+        <div><span>Monday – Sunday</span><b>12:00 AM – 3:00 AM</b></div>
+        <div><span>Monday – Sunday</span><b>12:00 PM – 11:00 PM</b></div>
+        <div><span>Order options</span><b>Dine-in · Takeaway · Delivery</b></div>
+        <div><span>Food type</span><b>Veg &amp; Non-Veg</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand">
+          <span class="brand-mark"><img class="brand-mark-img" alt="Viibee Time logo"></span>
+          <span class="brand-text"><strong>Viibee Time</strong><span>Sidhapudur · Coimbatore</span></span>
+        </div>
+        <p>Chaat, rolls, kebabs, biryani and North Indian favourites — proud to serve Sidhapudur.</p>
+      </div>
+      <div class="foot-col">
+        <h5>Explore</h5>
+        <a href="#menu">Menu</a>
+        <a href="#amenities">Services</a>
+        <a href="#why">Why Us</a>
+        <a href="#faq">FAQ</a>
+        <a href="#visit">Visit us</a>
+      </div>
+      <div class="foot-col">
+        <h5>Contact</h5>
+        <p>Sidhapudur, Coimbatore, Tamil Nadu</p>
+        <p>Mon – Sun · 12:00 AM – 3:00 AM &amp; 12:00 PM – 11:00 PM</p>
+        <p>See official listing for phone &amp; reservations</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year"></span> Viibee Time. All prices set by the restaurant.</span>
+      <span>Sidhapudur, Coimbatore</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
